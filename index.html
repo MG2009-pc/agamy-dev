@@ -4,11 +4,32 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AGAMY.DEV</title>
+    <title>Mohamed Agamy</title>
 <meta name="google-site-verification" content="N9FVzGmlCZpkUCBaeqTcCR3Dn4_PVE82d9F1TfhGoGU" />
 
-     <meta name="description" content="Mohamed Ahmed Agamy Main Portoflio Information and Projects` About Me.">
-    <meta name="keywords" content="MOHAMED AGAMY , mohamed agamy,Mohamed Agamy, محمد عجمي,   Agamista, Agamy.Dev">
+<link rel="icon"
+href="https://mg2009-pc.github.io/mohamed-agamy-dev/pho.jpg"
+type="image/jpeg">
+<link rel="apple-touch-icon"
+href="https://mg2009-pc.github.io/mohamed-agamy-dev/pho.jpg">
+
+<meta name="description" content="Mohamed Agamy - Web Developer and Programmer. متخصص في تطوير مواقع الويب وتطبيقات Android باستخدام HTML, CSS, JavaScript, Java وKotlin.">
+<meta name="keywords" content="Mohamed Agamy, Mohamed Ahmed Agamy, Agamy.Dev, Agamy, Agamy tab, محمد العجمي, Mohamed Agamy ">
+<meta name="author" content="Mohamed Agamy">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://mg2009-pc.github.io/mohamed-agamy-dev/">
+<meta property="og:title" content="Mohamed Agamy | Developer Portfolio">
+<meta property="og:description" content="Official portfolio of Mohamed Agamy - Web Developer and Programmer.">
+<meta property="og:image" content="https://mg2009-pc.github.io/mohamed-agamy-dev/pho.jpg">
+<meta property="og:url" content="https://mg2009-pc.github.io/mohamed-agamy-dev/">
+<meta property="og:type" content="website">
+
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
         <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#000000f1">
     <link rel="apple-touch-icon" href="icon-192.png">
@@ -356,6 +377,51 @@
             color: var(--text-muted);
         }
 
+ /* Code Showcase Window */
+        .code-editor-box {
+            background: #0d1117;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 14px;
+            overflow: hidden;
+            font-family: 'Fira Code', monospace;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        .code-header {
+            background: #161b22;
+            padding: 10px 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .code-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .code-body {
+            padding: 20px;
+            color: #c9d1d9;
+            font-size: 0.88rem;
+            line-height: 1.6;
+            overflow-x: auto;
+        }
+
+ /* Project Estimator Calculator */
+        .estimator-card {
+            background: rgba(15, 20, 32, 0.85);
+            border: 1px solid var(--primary-glow);
+            border-radius: 20px;
+            padding: 30px;
+        }
+
+        
+
+
+        
         /* Form Inputs */
         .form-label {
             color: #f3f4f6 !important;
@@ -691,6 +757,51 @@
         </div>
     </section>
 
+
+<section class="py-5">
+        <div class="container py-4">
+            <div class="row align-items-center g-5" data-aos="fade-up">
+                <div class="col-lg-5">
+                    <span class="text-primary fw-bold text-uppercase">Code Standards</span>
+                    <h2 class="display-6 fw-bold text-white mt-1 mb-3">Clean & Maintainable Code Architecture</h2>
+                    <p class="text-muted fs-6 mb-3">
+                        Writing clean code isn't just about functionality; it's about scalability, speed, and easy collaboration for future developer handovers.
+                    </p>
+                    <span class="ar-text fs-6">
+                        كتابة كود برمجي نظيف، منظم وسهل الصيانة متبعاً أفضل المعايير القياسية العالمية.
+                    </span>
+                </div>
+                <div class="col-lg-7">
+                    <div class="code-editor-box">
+                        <div class="code-header">
+                            <span class="code-dot" style="background:#ff5f56"></span>
+                            <span class="code-dot" style="background:#ffbd2e"></span>
+                            <span class="code-dot" style="background:#27c93f"></span>
+                            <span class="text-muted fs-6 ms-2">AgamyDeveloper.js</span>
+                        </div>
+                        <div class="code-body">
+<pre><code class="text-info">const</code> <span class="text-warning">developer</span> = {
+    name: <span class="text-success">'Mohamed Agamy'</span>,
+    role: <span class="text-success">'Frontend Engineer'</span>,
+    speciality: [<span class="text-success">'Applications'</span>, <span class="text-success">'Websites'</span>, <span class="text-success">'UI/UX Design'</span>],
+    isAvailableForHire: <span class="text-danger">true</span>,
+    buildProject: <span class="text-info">async</span> (<span class="text-warning">projectRequirements</span>) => {
+        <span class="text-info">const</span> solution = <span class="text-info">await</span> optimizeArchitecture;
+        <span class="text-info">return</span> solution.deliverCleanCode();
+    }
+};
+<span class="text-secondary">// Executing perfection for every platform</span>
+developer.buildProject({ speed: <span class="text-success">'100%'</span>, mobileResponsive: 
+<span class="text-danger">true</span> });</pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
     <section id="faq" class="py-5">
         <div class="container py-4">
             <div class="text-center mb-5" data-aos="fade-up">
@@ -732,6 +843,77 @@
         </div>
     </section>
 
+
+  
+
+
+      <section id="estimator" class="py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold text-white">Project <span class="accent-text">Cost Estimator</span></h2>
+                <p class="text-muted mb-0">Get an instant preliminary calculation for your desired website or app</p>
+                <span class="ar-text">حاسبة تقدير تكلفة ومدة المشروع المبدئية التفاعلية</span>
+            </div>
+
+            <div class="row justify-content-center" data-aos="fade-up">
+                <div class="col-lg-8">
+                    <div class="estimator-card">
+                        <div class="mb-4">
+                            <label class="form-label text-white fw-semibold">1. Select Project Type / اختر نوع المشروع:</label>
+                            <select id="est-type" class="form-select form-control-custom" onchange="calculateEstimate()">
+                                <option value="teacher">Teacher Educational Platform _ منصة تعليمية للمدرسين</option>
+                                <option value="website">Custom Business Website_موقع تعريفي للشركة/نشاطك</option>
+                                <option value="pwa">Progressive Web Application_PWA تطبيق جوال</option>
+                                <option value="ui">UI/UX Design & Frontend Only_تصميم واجهات</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label text-white fw-semibold">2. Choose Pages & Complexity / عدد الصفحات والخصائص:</label>
+                            <select id="est-pages" class="form-select form-control-custom" onchange="calculateEstimate()">
+                                <option value="1">Landing Page (صفحة واحدة متكاملة)</option>
+                                <option value="3">3 - 5 Pages (عدة صفحات)</option>
+                                <option value="10">Full Platform with Admin Panel (منصة كاملة بـ لوحة تحكم)</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label text-white fw-semibold">3. Additional Features / ميزات إضافية:</label>
+                            <div class="row g-2">
+                                <div class="col-md-6">
+                                    <div class="form-check text-muted">
+                                        <input class="form-check-input" type="checkbox" id="est-opt1" onchange="calculateEstimate()">
+                                        <label class="form-check-label text-white" for="est-opt1">PWA Offline Mode (عمل بدون إنترنت)</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-check text-muted">
+                                        <input class="form-check-input" type="checkbox" id="est-opt2" onchange="calculateEstimate()">
+                                        <label class="form-check-label text-white" for="est-opt2">Student Exam System (نظام امتحانات للمدرسين)</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-3 bg-dark bg-opacity-75 border border-primary border-opacity-25 text-center mt-4">
+                            <small class="text-muted d-block mb-1">Estimated Timeline & Range / التقدير المبدئي للوقت والتكلفة</small>
+                            <h3 class="fw-bold accent-text mb-1" id="est-price" >$2500 - $8000 Eg.P</h3>
+                            <span  style="color: white;">Estimated Duration: 5 - 8 Days</span>
+                            
+                            <div class="mt-3" >
+                                <a id="est-whatsapp-link" href="#" target="_blank" class="btn btn-custom btn-sm" style="background-color: #27c93f;">
+                                    <i class="fa-brands fa-whatsapp fs-5 me-1"></i> Order This Plan via WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+ 
     <section id="contact" class="py-5">
         <div class="container py-4">
             <div class="row justify-content-center">
@@ -761,7 +943,7 @@
                     </form>
 
                     <div class="mt-4 fs-4 d-flex justify-content-center gap-4">
-                        <a href="https://github.com/MG2009-pc" class="text-muted"><i class="fa-brands fa-github"></i></a>
+                        <a href="" class="text-muted"><i class="fa-brands fa-github"></i></a>
                         <a href="" class="text-muted"><i class="fa-brands fa-linkedin"></i></a>
                         <a href="#" class="text-muted"><i class="fa-brands fa-x-twitter"></i></a>
                     </div>
